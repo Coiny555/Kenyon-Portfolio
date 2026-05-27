@@ -4,7 +4,9 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 
-function App() {
+import Home from './Pages/Home.tsx'
+
+function AppContent() {
   const [count, setCount] = useState(0)
 
   return (
@@ -119,4 +121,8 @@ function App() {
   )
 }
 
-export default App
+export default function App() {
+  return(
+    <Home/>
+  )
+}
